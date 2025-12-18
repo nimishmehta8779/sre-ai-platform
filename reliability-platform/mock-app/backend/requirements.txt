@@ -1,0 +1,4 @@
+flask
+flask-cors
+google-cloud-firestore
+gunicorn

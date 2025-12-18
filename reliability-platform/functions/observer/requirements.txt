@@ -1,0 +1,3 @@
+google-cloud-monitoring
+google-cloud-bigquery
+functions-framework

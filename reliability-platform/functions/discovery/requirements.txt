@@ -1,0 +1,3 @@
+google-cloud-asset
+google-cloud-bigquery
+functions-framework
